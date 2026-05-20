@@ -1,0 +1,172 @@
+[
+  {
+    "name": "教科:算数",
+    "description": "算数の学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "教科:英語",
+    "description": "英語の学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "教科:国語",
+    "description": "国語の学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "教科:理科",
+    "description": "理科の学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "教科:社会",
+    "description": "社会の学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "教科:プログラミング",
+    "description": "プログラミングの学習です",
+    "color": "1f77b4"
+  },
+  {
+    "name": "種類:しくみを知る",
+    "description": "言葉やしくみを知る学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "種類:練習する",
+    "description": "問題を解いて練習する学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "種類:まちがい発見",
+    "description": "まちがえた理由を見つける学習です",
+    "color": "d73a4a"
+  },
+  {
+    "name": "種類:ふりかえり",
+    "description": "前に学んだことをもう一度たしかめる学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "種類:テスト練習",
+    "description": "テストに向けてたしかめる学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "種類:文章を書く",
+    "description": "文章、作文、レポートを書く学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "種類:ふしぎメモ",
+    "description": "疑問やたしかめたいことを出した学習です",
+    "color": "5319e7"
+  },
+  {
+    "name": "状態:はじめられる",
+    "description": "すぐに学習を始められる状態です",
+    "color": "0e8a16"
+  },
+  {
+    "name": "状態:考え中",
+    "description": "何がわからないかを先に見つける状態です",
+    "color": "b60205"
+  },
+  {
+    "name": "状態:見直し中",
+    "description": "答えや考え方をもう一度見ている状態です",
+    "color": "fbca04"
+  },
+  {
+    "name": "状態:できた",
+    "description": "この学習は終わった状態です",
+    "color": "cfd3d7"
+  },
+  {
+    "name": "公開:のせる",
+    "description": "Webの学習レポートに載せます",
+    "color": "0b6b75"
+  },
+  {
+    "name": "公開:のせない",
+    "description": "Webの学習レポートには載せません",
+    "color": "6e7781"
+  },
+  {
+    "name": "助け:ヒント",
+    "description": "まずヒントがほしい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "助け:説明",
+    "description": "順番に説明してほしい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "助け:練習",
+    "description": "似た問題で練習したい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "助け:見直し",
+    "description": "自分の答えを見直してほしい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "助け:覚える",
+    "description": "覚えて使えるようにしたい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "助け:先生に聞く",
+    "description": "先生や保護者にも聞きたい状態です",
+    "color": "d4c5f9"
+  },
+  {
+    "name": "むずかしさ:やさしい",
+    "description": "基礎からたしかめる内容です",
+    "color": "c2e0c6"
+  },
+  {
+    "name": "むずかしさ:ふつう",
+    "description": "ふつうの難しさの内容です",
+    "color": "fef2c0"
+  },
+  {
+    "name": "むずかしさ:むずかしい",
+    "description": "少しむずかしい内容です",
+    "color": "f9d0c4"
+  },
+  {
+    "name": "注意:すぐ答えを見ない",
+    "description": "すぐ答えを見ると考える練習になりにくい内容です",
+    "color": "e99695"
+  },
+  {
+    "name": "注意:テスト関係",
+    "description": "テストに関係する大事な内容です",
+    "color": "e99695"
+  },
+  {
+    "name": "注意:先生や保護者に聞く",
+    "description": "AIだけで決めず先生や保護者にも聞く内容です",
+    "color": "e99695"
+  },
+  {
+    "name": "閉じる目安:説明できた",
+    "description": "自分の言葉で説明できたら閉じます",
+    "color": "c5def5"
+  },
+  {
+    "name": "閉じる目安:見直しできた",
+    "description": "見直しとふりかえりが終わったら閉じます",
+    "color": "c5def5"
+  },
+  {
+    "name": "閉じる目安:似た問題ができた",
+    "description": "似た問題でたしかめたら閉じます",
+    "color": "c5def5"
+  }
+]
